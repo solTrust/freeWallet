@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+out/
+cache/
+lib/
+.vite/
+*.log

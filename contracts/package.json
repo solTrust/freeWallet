@@ -1,0 +1,13 @@
+{
+  "name": "freewallet-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Contrats Solidity de freeWallet (escrow déterministe CREATE2)",
+  "scripts": {
+    "build": "node scripts/compile.cjs",
+    "test": "forge test"
+  },
+  "devDependencies": {
+    "solc": "0.8.24"
+  }
+}
